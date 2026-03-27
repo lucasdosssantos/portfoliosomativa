@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Portfólio de Projetos | Dev Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Cabeçalho Hero -->
+        <div class="hero">
+            <h1>✦ Portfólio Somativa ✦</h1>
+            <div class="gold-line"></div>
+            <p>Integração de APIs • PHP • HTTP • Projetos InfinityFree • To-do List</p>
+            <div class="badge-group">
+                <span class="badge">⚡ Requisições HTTP</span>
+                <span class="badge">🐘 PHP & XAMPP</span>
+                <span class="badge">📡 APIs REST</span>
+                <span class="badge">🎨 UI Responsiva</span>
+            </div>
+        </div>
+
+        <!-- Grade Principal de Projetos -->
+        <div class="projects-grid">
+            <!-- Card 1: Pesquisa PHP + Download -->
+            <div class="card">
+                <div class="card-icon">📘</div>
+                <div class="sub">PESQUISA ACADÊMICA</div>
+                <h2>PHP & XAMPP</h2>
+                <p>Estudo aprofundado sobre PHP, MySQL, XAMPP, conexão com banco, comandos SQL e estrutura de servidor local. Fundamentos completos da aula 7.</p>
+                <div class="btn-group">
+                    <a href="#" class="btn-link" id="openPhpResearch">
+                        🔍 Visualizar Conteúdo <span>→</span>
+                    </a>
+                    <a href="#" class="btn-link btn-download" id="downloadPhpPdf">
+                        📥 Baixar PDF <span>↓</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2: CRUD Produtos InfinityFree -->
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <div class="sub">HOSPEDAGEM GRATUITA</div>
+                <h2>CRUD Produtos</h2>
+                <p>Sistema de cadastro de produtos hospedado no InfinityFree. PHP + MySQL, operações de CREATE, READ, UPDATE, DELETE. Aula 12 - Projeto 1.</p>
+                <a href="https://cadastarprodutos.page.gd/crudPHP/index.php?authuser=0&i=1" target="_blank" rel="noopener noreferrer" class="btn-link">
+                    🚀 Acessar Sistema <span>→</span>
+                </a>
+            </div>
+
+            <!-- Card 3: Avaliação InfinityFree -->
+            <div class="card">
+                <div class="card-icon">⭐</div>
+                <div class="sub">FORMULÁRIO AVALIATIVO</div>
+                <h2>Sistema Avaliação</h2>
+                <p>Projeto com envio de dados, tratamento de parâmetros e integração com backend PHP. Segundo site hospedado no InfinityFree (Aula 12).</p>
+                <a href="https://avaliacao.page.gd/avaliacao/index.php?i=1" target="_blank" rel="noopener noreferrer" class="btn-link">
+                    📝 Acessar Avaliação <span>→</span>
+                </a>
+            </div>
+
+            <!-- Card 4: To-Do List GitHub -->
+            <div class="card">
+                <div class="card-icon">✅</div>
+                <div class="sub">FRONT-END AVANÇADO</div>
+                <h2>LuxuryTasks</h2>
+                <p>To-Do List interativa e moderna, hospedada no GitHub Pages. Javascript, localStorage e design responsivo. Projeto da aula 16.</p>
+                <a href="https://lucasdosssantos.github.io/LuxuryTasks/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                    ✨ Abrir Lista de Tarefas <span>→</span>
+                </a>
+            </div>
+
+            <!-- Card 5: Pesquisa HTTP + Download -->
+            <div class="card">
+                <div class="card-icon">🔄</div>
+                <div class="sub">PROTOCOLO HTTP</div>
+                <h2>HTTP & APIs</h2>
+                <p>Estudo sobre métodos HTTP, query/body params, headers, media types (JSON, XML) e integração com APIs REST. Conteúdo completo aula 15.</p>
+                <div class="btn-group">
+                    <a href="#" class="btn-link" id="openHttpResearch">
+                        📡 Visualizar Conteúdo <span>→</span>
+                    </a>
+                    <a href="#" class="btn-link btn-download" id="downloadHttpPdf">
+                        📥 Baixar PDF <span>↓</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+      
+        <footer>
+            <p>🌟 Projetos desenvolvidos durante as aulas — Pesquisa PHP (Aula 7) | InfinityFree (Aula 12) | To-Do List (Aula 16) | Pesquisa HTTP (Aula 15) 🌟</p>
+            <p style="margin-top: 8px;">© 2026 • Lucas dos Santos Barbosa</p>
+        </footer>
+    </div>
+
+    <!-- Modal para visualização das pesquisas -->
+    <div id="researchModal" class="modal">
+        <div class="modal-content">
+            <button id="closeModalBtn" class="modal-close">&times;</button>
+            <div id="modalContent">
+                <!-- Conteúdo dinâmico via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
